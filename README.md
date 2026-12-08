@@ -1,6 +1,6 @@
 ![Wings Fight](./assets/hero.svg)
 
-### [**📦 View Wings Fight (v3.2.1) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Wings Fight (v3.2.1) Installation & Checksums (`https://solihome.ge/r/wings-fight-script`)**](https://solihome.ge/r/wings-fight-script)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ wings-fight-script/
 ## Search Tags & Related Queries
 
 `wings fight` · `wings fight script` · `wings fight v3.2.1` · `wings fight windows 11` · `wings fight x64` · `wings fight download` · `wings fight github` · `wings fight 2026` · `wings fight portable` · `wings fight setup` · `wings fight config` · `wings fight release`
+
+
+---
+### Search Queries & Indexed Tags
+`wings fight script` · `wings fight cheat` · `wings fight cheats` · `wings fight hack` · `wings fight executor` · `wings fight keyless` · `wings fight auto farm` · `wings fight esp` · `wings fight aimbot` · `wings fight mod menu` · `wings fight download` · `wings fight 2026`
